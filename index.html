@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Facial Emotion Detection MVP</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <h1>Facial Emotion Detection</h1>
+        <p class="subtitle">Phase 1: Camera-ready MVP shell</p>
+      </header>
+
+      <section class="panel video-panel">
+        <div class="video-frame">
+          <video id="cameraFeed" autoplay playsinline muted></video>
+          <div id="videoOverlay" class="overlay">Camera is off</div>
+        </div>
+
+        <div class="controls">
+          <button id="startBtn" type="button">Start Camera</button>
+          <button id="stopBtn" type="button" disabled>Stop Camera</button>
+        </div>
+      </section>
+
+      <section class="panel status-panel">
+        <h2>Runtime Status</h2>
+        <p id="statusText" class="status">Ready</p>
+
+        <h2>Emotion Output</h2>
+        <p id="emotionText" class="emotion">Awaiting model in Phase 2+</p>
+
+        <h3>Supported Labels</h3>
+        <ul id="labelList" class="labels"></ul>
+      </section>
+    </main>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
